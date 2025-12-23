@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#3e2e47">
+
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+        <TextView
+    android:id="@+id/textWelcome"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Welcome to Mobile Accessories!"
+    android:textSize="24sp"
+    android:textStyle="bold"
+    android:textColor="@color/white"
+    android:layout_marginBottom="24dp" />
+
+        <Button
+    android:id="@+id/btnCharges"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Charges"
+    android:backgroundTint="#e5ddeb"
+    android:textColor="@android:color/black"
+    android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnCovers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#e5ddeb"
+            android:textColor="@android:color/black"
+            android:text="Covers"
+             />
+
+        <Button
+    android:id="@+id/btnHeadPhones"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="HeadPhones"
+    android:layout_marginBottom="16dp"
+            android:backgroundTint="#e5ddeb"
+            android:textColor="@android:color/black"/>
+
+
+        <Button
+    android:id="@+id/btntransaction"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Transaction"
+    android:backgroundTint="#e5ddeb"
+    android:textColor="@android:color/black"
+    android:layout_marginBottom="16dp" />
+
+    </LinearLayout> </ScrollView>
